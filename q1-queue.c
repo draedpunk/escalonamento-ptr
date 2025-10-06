@@ -21,7 +21,7 @@ bool esta_vazia(Fila* fila) {
     return fila->comeco == NULL;
 }
 
-// Insere no fim
+
 void enqueue(Fila* fila, int valor) {
     No* novo = (No*)malloc(sizeof(No));
     novo->dado = valor;
@@ -35,7 +35,6 @@ void enqueue(Fila* fila, int valor) {
     fila->fim = novo;
 }
 
-// Remove do começo
 void dequeue(Fila* fila) {
     if (esta_vazia(fila)) {
         printf("Fila vazia! Nada pra remover.\n");
@@ -45,7 +44,7 @@ void dequeue(Fila* fila) {
     No* temporario = fila->comeco;
     fila->comeco = fila->comeco->proximo;
 
-    if (fila->comeco == NULL) fila->fim = NULL; // ficou vazia
+    if (fila->comeco == NULL) fila->fim = NULL; 
     free(temporario);
 }
 
