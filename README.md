@@ -50,5 +50,7 @@ Implementar a lógica do **escalonador Round Robin**, considerando:
 ---
 
 **Pamela Rodrigues**
+
 Análise e Desenvolvimento de Sistemas | Turma B
+
 CESRAR School
