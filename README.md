@@ -44,6 +44,9 @@ Implementar a lógica do **escalonador Round Robin**, considerando:
    Quando todos os processos terminam, o programa imprime:  
    `Todos os processos foram concluídos!`
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/89ee6b16-be08-493c-b2b6-bedfaac2a8e5" />
+
+
 ---
 
 **Pamela Rodrigues**
